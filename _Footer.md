@@ -4,4 +4,4 @@
 
 [mmii]: <..>
 [0001]: </the-number/mmii/tree/feature/0001/hello-world-mmii>
-[0002]: <../tree/feature/0002/Ci-workflow>
+[0002]: <../tree/feature/0002/ci-workflow>
