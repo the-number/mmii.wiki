@@ -1,9 +1,9 @@
 ## verbs
 
- - next
- - previous
- - no
+ - [next]
+ - [prev]
+ - [no]
 
 [next]: <>
 [prev]: <>
-[no]: <>
+[no]: <https://github.com/the-number/mmii/wiki/Home/_history>
